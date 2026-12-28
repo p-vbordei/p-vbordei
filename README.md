@@ -39,6 +39,8 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | [mcp-provenance](https://github.com/p-vbordei/mcp-provenance) | TypeScript | Sign, verify, and publish MCP servers with capability declarations and cryptographic provenance. |
 | [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
 | [dsl](https://github.com/p-vbordei/dsl) | Python | Domain-Shared Lexicon skill & linter for Claude Code — keeps AI terminology aligned per project and domain. |
+| [v-dev-architect](https://github.com/p-vbordei/v-dev-architect) | HTML · Docs | Claude skill (*Infinite Zoom & Fakes-First*) guiding business-strategy-to-code architecture mapping. |
+| [triz-agent](https://github.com/p-vbordei/triz-agent) | TypeScript | Multi-agent TRIZ problem-solving system with SSE streaming and vector search. |
 | [personal-ediscovery](https://github.com/p-vbordei/personal-ediscovery) | Python | Privacy-first local indexer for personal email, chats, photos, and documents — with an MCP server interface. |
 | [caregiver-os](https://github.com/p-vbordei/caregiver-os) | Python | Open-source coordination OS for caregivers of an aging parent or disabled family member. |
 | [channel-capability-matrix](https://github.com/p-vbordei/channel-capability-matrix) | TypeScript | Open schema & library for messaging-channel capabilities (text, markdown, buttons, threading, E2EE). |
@@ -58,7 +60,7 @@ Lightweight, dependency-minimal libraries for runtime safety, prompt/data defens
 | [loop-guardrail-ts](https://github.com/p-vbordei/loop-guardrail-ts) · [py](https://github.com/p-vbordei/loop-guardrail-py) · [rs](https://github.com/p-vbordei/loop-guardrail-rs) | TS · Python · Rust | Sliding-window tool-call loop guardrails to bound runaway agent execution. |
 | [rate-limit-guard-ts](https://github.com/p-vbordei/rate-limit-guard-ts) · [py](https://github.com/p-vbordei/rate-limit-guard-py) · [rs](https://github.com/p-vbordei/rate-limit-guard-rs) | TS · Python · Rust | Cross-session and cross-process API rate-limit guard for LLM providers. |
 | [think-scrubber-ts](https://github.com/p-vbordei/think-scrubber-ts) · [py](https://github.com/p-vbordei/think-scrubber-py) · [rs](https://github.com/p-vbordei/think-scrubber-rs) | TS · Python · Rust | Stateful streaming parser to scrub or extract reasoning blocks from LLM streams. |
-| [context-compressor-py](https://github.com/p-vbordei/context-compressor-py) · [rs](https://github.com/p-vbordei/context-compressor-rs) | Python · Rust | Token-budget manager and conversation context compressor for AI agents. |
+| [context-compressor-ts](https://github.com/p-vbordei/context-compressor-ts) · [py](https://github.com/p-vbordei/context-compressor-py) · [rs](https://github.com/p-vbordei/context-compressor-rs) | TS · Python · Rust | Token-budget manager and conversation context compressor for AI agents. |
 | [markdown-streaming](https://github.com/p-vbordei/markdown-streaming) | TypeScript | Incremental Markdown-to-HTML streaming renderer (always valid HTML mid-stream). |
 | [token-est](https://github.com/p-vbordei/token-est) | TypeScript | Fast zero-dependency heuristic LLM token estimator (no tokenizer downloads). |
 | [memory-portability](https://github.com/p-vbordei/memory-portability) | TypeScript | Portable schema for episodic, semantic, and procedural agent memory across frameworks. |
@@ -80,15 +82,35 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 
 ---
 
-## Machine Learning (Rust) & Resilience Primitives (TypeScript)
+## Machine Learning (Rust)
 
 | Repository | Language | What it does |
 |---|---|---|
 | [gbt-quantile](https://github.com/p-vbordei/gbt-quantile) | Rust | Pure-Rust gradient-boosted trees with quantile regression, pinball loss, early stopping, and JSON serialization (zero BLAS/C++/Python). |
-| [circuit-breaker](https://github.com/p-vbordei/circuit-breaker) | TypeScript | Zero-dep async circuit breaker (`closed` / `open` / `half-open` state machine). |
-| [pretry](https://github.com/p-vbordei/pretry) | TypeScript | Zero-dep promise retry with exponential backoff, jitter, and `AbortSignal`. |
-| [token-bucket](https://github.com/p-vbordei/token-bucket) | TypeScript | Zero-dep token-bucket rate limiter with continuous refill and keyed registry. |
-| [async-mutex](https://github.com/p-vbordei/async-mutex) | TypeScript | Zero-dep async `Mutex`, `RWLock` (writer-preference), and `Semaphore`. |
+
+---
+
+## Embedded, Edge & Signal Processing
+
+| Repository | Language | What it does |
+|---|---|---|
+| [esp32-csi-breathing-monitor](https://github.com/p-vbordei/esp32-csi-breathing-monitor) | Python | Contactless sleep & breathing monitor on a single ESP32-S3 via WiFi CSI (educational). |
+| [thermal-hotspot-sim](https://github.com/p-vbordei/thermal-hotspot-sim) | Python | Desktop simulation of an ESP32-S3 + MLX90614 thermal hotspot scanner for electrical panels. |
+| [vibration-acoustic-signature](https://github.com/p-vbordei/vibration-acoustic-signature) | C | Predictive maintenance for power transformers via on-device FFT vibration analysis (ESP32-S3 + ADXL345). |
+| [portable-c37118-gateway](https://github.com/p-vbordei/portable-c37118-gateway) | Python | Portable IEEE C37.118.2 synchrophasor gateway (PDC): real-time binary parser and live phasor-diagram UI. |
+
+---
+
+## Zero-Dependency TypeScript Toolkit
+
+Tiny, strict TypeScript utilities — dual ESM+CJS, zero runtime dependencies, high CI-enforced coverage.
+
+| Category | Packages |
+|---|---|
+| **Concurrency & Resilience** | [circuit-breaker](https://github.com/p-vbordei/circuit-breaker) · [pretry](https://github.com/p-vbordei/pretry) · [token-bucket](https://github.com/p-vbordei/token-bucket) · [async-mutex](https://github.com/p-vbordei/async-mutex) · [pqueue-tiny](https://github.com/p-vbordei/pqueue-tiny) · [pmap-bounded](https://github.com/p-vbordei/pmap-bounded) · [cancellable](https://github.com/p-vbordei/cancellable) · [typed-event-bus](https://github.com/p-vbordei/typed-event-bus) |
+| **HTTP, Web & Security** | [hmac-sign](https://github.com/p-vbordei/hmac-sign) · [ws-reconnect](https://github.com/p-vbordei/ws-reconnect) · [etag](https://github.com/p-vbordei/etag) · [cookies-tiny](https://github.com/p-vbordei/cookies-tiny) · [content-negotiation](https://github.com/p-vbordei/content-negotiation) |
+| **Time & Scheduling** | [nl-cron](https://github.com/p-vbordei/nl-cron) · [cron-describe](https://github.com/p-vbordei/cron-describe) · [cron-next](https://github.com/p-vbordei/cron-next) · [human-duration](https://github.com/p-vbordei/human-duration) · [relative-time](https://github.com/p-vbordei/relative-time) · [business-days](https://github.com/p-vbordei/business-days) · [tz-clock](https://github.com/p-vbordei/tz-clock) |
+| **Data & CLI** | [lru-tiny](https://github.com/p-vbordei/lru-tiny) · [tiny-validator](https://github.com/p-vbordei/tiny-validator) · [parse-args](https://github.com/p-vbordei/parse-args) · [dotenv-tiny](https://github.com/p-vbordei/dotenv-tiny) · [slug](https://github.com/p-vbordei/slug) |
 
 ---
 
@@ -98,4 +120,4 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 - **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
 - **Minimal dependencies.** Small, auditable packages without transitive bloat.
 - **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
-- **Open & transparent.** Apache-2.0 across libraries and protocols (`kindred` and `agent-rooms-rs` under AGPL-3.0).
+- **Open & transparent.** Apache-2.0 across libraries and protocols (`triz-agent` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
