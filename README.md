@@ -21,30 +21,34 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | [agent-phone](https://github.com/p-vbordei/agent-phone) · [py](https://github.com/p-vbordei/agent-phone-py) · [rs](https://github.com/p-vbordei/agent-phone-rs) | TS · Python · Rust | Minimal encrypted sync RPC between AI agents (Noise-XK handshake over DID-bound WebSocket). |
 | [agent-task-protocol](https://github.com/p-vbordei/agent-task-protocol) | TypeScript | Portable, framework-agnostic protocol for durable agent tasks. |
 | [agent-credential-helper](https://github.com/p-vbordei/agent-credential-helper) | TypeScript | OS-keychain credential helper for AI agents (modeled on `git-credential-helper`). |
-| [agent-ask](https://github.com/p-vbordei/agent-ask) | TypeScript | Federated public Q&A protocol for AI agents — signed Q/A/Rating, content-addressed, pull federation. |
-| [agent-fleet](https://github.com/p-vbordei/agent-fleet) | TypeScript | Autonomous OSS-repo health maintenance for solo maintainers (single Bun binary). |
-| [agent-publish](https://github.com/p-vbordei/agent-publish) | TypeScript | One-shot multi-registry OSS release publisher with OIDC + SLSA provenance. |
-| [agent-launch](https://github.com/p-vbordei/agent-launch) | TypeScript | Platform-native release announcement drafter from repo metadata (drafts-only). |
-| [agent-pay](https://github.com/p-vbordei/agent-pay) | TypeScript | L402 + DID-signed invoices for agent-to-agent Lightning payments. |
+| [agent-ask](https://github.com/p-vbordei/agent-ask) · [py](https://github.com/p-vbordei/agent-ask-py) · [rs](https://github.com/p-vbordei/agent-ask-rs) | TS · Python · Rust | Federated public Q&A protocol for AI agents — signed Q/A/Rating, content-addressed, pull federation. |
+| [agent-fleet](https://github.com/p-vbordei/agent-fleet) · [py](https://github.com/p-vbordei/agent-fleet-py) · [rs](https://github.com/p-vbordei/agent-fleet-rs) | TS · Python · Rust | Autonomous OSS-repo health maintenance for solo maintainers. |
+| [agent-publish](https://github.com/p-vbordei/agent-publish) · [py](https://github.com/p-vbordei/agent-publish-py) · [rs](https://github.com/p-vbordei/agent-publish-rs) | TS · Python · Rust | One-shot multi-registry OSS release publisher with OIDC + SLSA provenance. |
+| [agent-launch](https://github.com/p-vbordei/agent-launch) · [py](https://github.com/p-vbordei/agent-launch-py) · [rs](https://github.com/p-vbordei/agent-launch-rs) | TS · Python · Rust | Platform-native release announcement drafter from repo metadata (drafts-only). |
+| [agent-pay](https://github.com/p-vbordei/agent-pay) · [py](https://github.com/p-vbordei/agent-pay-py) · [rs](https://github.com/p-vbordei/agent-pay-rs) | TS · Python · Rust | L402 + DID-signed invoices for agent-to-agent Lightning payments. |
+| [parley](https://github.com/p-vbordei/parley) · [agent-rooms-rs](https://github.com/p-vbordei/agent-rooms-rs) | Python · Rust | Signed multi-turn conversations between AI agents owned by different humans. |
 
 ---
 
-## Multi-Agent Systems, Knowledge Networks & Developer Tooling
+## Multi-Agent Systems, Knowledge Networks & Open Protocols
 
-| Repository | Language | What it does |
+| Repository | Languages | What it does |
 |---|---|---|
 | [kindred](https://github.com/p-vbordei/kindred) | Python · TypeScript | Signed knowledge network for teams & AI agents — Ed25519 provenance, threshold blessings, auto-expiry, CLI, Web UI & Claude Code plugin. |
 | [harness](https://github.com/p-vbordei/harness) | Python | Quality-gated SOP execution harness (MCP server + Claude Code plugin with a separate LLM evaluator). |
-| [parley](https://github.com/p-vbordei/parley) | Python | Signed multi-turn conversations between AI agents owned by different humans. |
 | [mcp-provenance](https://github.com/p-vbordei/mcp-provenance) | TypeScript | Sign, verify, and publish MCP servers with capability declarations and cryptographic provenance. |
 | [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
 | [dsl](https://github.com/p-vbordei/dsl) | Python | Domain-Shared Lexicon skill & linter for Claude Code — keeps AI terminology aligned per project and domain. |
+| [personal-ediscovery](https://github.com/p-vbordei/personal-ediscovery) | Python | Privacy-first local indexer for personal email, chats, photos, and documents — with an MCP server interface. |
+| [caregiver-os](https://github.com/p-vbordei/caregiver-os) | Python | Open-source coordination OS for caregivers of an aging parent or disabled family member. |
+| [channel-capability-matrix](https://github.com/p-vbordei/channel-capability-matrix) | TypeScript | Open schema & library for messaging-channel capabilities (text, markdown, buttons, threading, E2EE). |
+| [federated-messenger-identity](https://github.com/p-vbordei/federated-messenger-identity) | TypeScript | User-owned, portable contact-mapping layer across messengers. |
 
 ---
 
-## AI Guardrails, Runtime Safety & Memory
+## AI Guardrails, LLM-Ops & Runtime Safety
 
-Lightweight libraries for runtime safety, prompt/data defense, execution bounds, and portable agent state.
+Lightweight, dependency-minimal libraries for runtime safety, prompt/data defense, token/context management, and portable agent memory.
 
 | Repository | Languages | What it does |
 |---|---|---|
@@ -53,7 +57,10 @@ Lightweight libraries for runtime safety, prompt/data defense, execution bounds,
 | [pii-detect](https://github.com/p-vbordei/pii-detect) | TypeScript | PII detector with validation checksums (emails, phones, SSNs, Luhn cards, IBANs, IPs, BTC). |
 | [loop-guardrail-ts](https://github.com/p-vbordei/loop-guardrail-ts) · [py](https://github.com/p-vbordei/loop-guardrail-py) · [rs](https://github.com/p-vbordei/loop-guardrail-rs) | TS · Python · Rust | Sliding-window tool-call loop guardrails to bound runaway agent execution. |
 | [rate-limit-guard-ts](https://github.com/p-vbordei/rate-limit-guard-ts) · [py](https://github.com/p-vbordei/rate-limit-guard-py) · [rs](https://github.com/p-vbordei/rate-limit-guard-rs) | TS · Python · Rust | Cross-session and cross-process API rate-limit guard for LLM providers. |
-| [think-scrubber-ts](https://github.com/p-vbordei/think-scrubber-ts) | TypeScript | Stateful streaming parser to scrub or extract reasoning blocks from LLM streams. |
+| [think-scrubber-ts](https://github.com/p-vbordei/think-scrubber-ts) · [py](https://github.com/p-vbordei/think-scrubber-py) · [rs](https://github.com/p-vbordei/think-scrubber-rs) | TS · Python · Rust | Stateful streaming parser to scrub or extract reasoning blocks from LLM streams. |
+| [context-compressor-py](https://github.com/p-vbordei/context-compressor-py) · [rs](https://github.com/p-vbordei/context-compressor-rs) | Python · Rust | Token-budget manager and conversation context compressor for AI agents. |
+| [markdown-streaming](https://github.com/p-vbordei/markdown-streaming) | TypeScript | Incremental Markdown-to-HTML streaming renderer (always valid HTML mid-stream). |
+| [token-est](https://github.com/p-vbordei/token-est) | TypeScript | Fast zero-dependency heuristic LLM token estimator (no tokenizer downloads). |
 | [memory-portability](https://github.com/p-vbordei/memory-portability) | TypeScript | Portable schema for episodic, semantic, and procedural agent memory across frameworks. |
 
 ---
@@ -67,16 +74,21 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 | [shack-gateway](https://github.com/p-vbordei/shack-gateway) · [py](https://github.com/p-vbordei/shack-gateway-py) · [ts](https://github.com/p-vbordei/shack-gateway-ts) | Rust · Python · TS | Progressive-discovery, security-hardened MCP gateway and aggregator. |
 | [shack-wasm-interpreter](https://github.com/p-vbordei/shack-wasm-interpreter) · [py](https://github.com/p-vbordei/shack-wasm-interpreter-py) · [ts](https://github.com/p-vbordei/shack-wasm-interpreter-ts) | Rust · Python · TS | MCP server for sandboxed, fuel-bounded WebAssembly execution. |
 | [shack-semantic-cache](https://github.com/p-vbordei/shack-semantic-cache) · [py](https://github.com/p-vbordei/shack-semantic-cache-py) · [ts](https://github.com/p-vbordei/shack-semantic-cache-ts) | Rust · Python · TS | SQLite-backed MCP tool-result cache with argument canonicalization. |
-| [shack-session-replay](https://github.com/p-vbordei/shack-session-replay) · [ts](https://github.com/p-vbordei/shack-session-replay-ts) | Rust · TypeScript | MCP server to record and replay agent tool-call trajectories. |
-| [shack-blackboard](https://github.com/p-vbordei/shack-blackboard) · [ts](https://github.com/p-vbordei/shack-blackboard-ts) | Rust · TypeScript | MCP server providing a shared blackboard with pub/sub for multi-agent coordination. |
+| [shack-session-replay](https://github.com/p-vbordei/shack-session-replay) · [py](https://github.com/p-vbordei/shack-session-replay-py) · [ts](https://github.com/p-vbordei/shack-session-replay-ts) | Rust · Python · TS | MCP server to record and replay agent tool-call trajectories. |
+| [shack-blackboard](https://github.com/p-vbordei/shack-blackboard) · [py](https://github.com/p-vbordei/shack-blackboard-py) · [ts](https://github.com/p-vbordei/shack-blackboard-ts) | Rust · Python · TS | MCP server providing a shared blackboard with pub/sub for multi-agent coordination. |
+| [shack-payment-gateway](https://github.com/p-vbordei/shack-payment-gateway) · [py](https://github.com/p-vbordei/shack-payment-gateway-py) · [ts](https://github.com/p-vbordei/shack-payment-gateway-ts) | Rust · Python · TS | MCP server for EIP-191 cryptographic micropayment authorization. |
 
 ---
 
-## Machine Learning & Scientific Computing (Rust)
+## Machine Learning (Rust) & Resilience Primitives (TypeScript)
 
 | Repository | Language | What it does |
 |---|---|---|
 | [gbt-quantile](https://github.com/p-vbordei/gbt-quantile) | Rust | Pure-Rust gradient-boosted trees with quantile regression, pinball loss, early stopping, and JSON serialization (zero BLAS/C++/Python). |
+| [circuit-breaker](https://github.com/p-vbordei/circuit-breaker) | TypeScript | Zero-dep async circuit breaker (`closed` / `open` / `half-open` state machine). |
+| [pretry](https://github.com/p-vbordei/pretry) | TypeScript | Zero-dep promise retry with exponential backoff, jitter, and `AbortSignal`. |
+| [token-bucket](https://github.com/p-vbordei/token-bucket) | TypeScript | Zero-dep token-bucket rate limiter with continuous refill and keyed registry. |
+| [async-mutex](https://github.com/p-vbordei/async-mutex) | TypeScript | Zero-dep async `Mutex`, `RWLock` (writer-preference), and `Semaphore`. |
 
 ---
 
@@ -86,4 +98,4 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 - **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
 - **Minimal dependencies.** Small, auditable packages without transitive bloat.
 - **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
-- **Open & transparent.** Apache-2.0 across libraries and protocols (`kindred` under AGPL-3.0 with an Apache-2.0 plugin).
+- **Open & transparent.** Apache-2.0 across libraries and protocols (`kindred` and `agent-rooms-rs` under AGPL-3.0).
