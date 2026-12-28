@@ -1,77 +1,71 @@
 # Vlad Bordei
 
-Tiny, focused TypeScript packages with zero (or near-zero) dependencies. All Apache-2.0, all dual ESM+CJS, all enforced ≥80% coverage in CI.
+**Principal Applied AI Engineer & Systems Architect** — building safe, verifiable, deterministic-first infrastructure for AI agents in **TypeScript, Python, and Rust**.
 
-## Packages
-
-### ⏰ Time toolkit
-
-| Package | What |
-|---|---|
-| [nl-cron](https://github.com/p-vbordei/nl-cron) | Parse natural-language schedule phrases (`"every monday at 9am"`) into 5-field cron expressions. |
-| [cron-describe](https://github.com/p-vbordei/cron-describe) | Validate cron expressions and produce human-readable English descriptions. |
-| [cron-next](https://github.com/p-vbordei/cron-next) | Compute the next/previous occurrence of a cron expression. Local or UTC. |
-| [human-duration](https://github.com/p-vbordei/human-duration) | Parse and format human durations (`"1h30m"` ↔ `5_400_000ms`). |
-| [relative-time](https://github.com/p-vbordei/relative-time) | Smart relative-time formatting (`"2 hours ago"`, `"in 3 days"`). |
-| [business-days](https://github.com/p-vbordei/business-days) | Add/subtract working days, with configurable weekends and holidays. |
-| [tz-clock](https://github.com/p-vbordei/tz-clock) | Project moments into IANA timezones — wall-clock fields, UTC offset. Built on `Intl`. |
-
-### 🌐 HTTP / network toolkit
-
-| Package | What |
-|---|---|
-| [pretry](https://github.com/p-vbordei/pretry) | Promise retry with exponential backoff, jitter, AbortSignal. |
-| [circuit-breaker](https://github.com/p-vbordei/circuit-breaker) | Closed/open/half-open state machine for async ops. |
-| [cookies-tiny](https://github.com/p-vbordei/cookies-tiny) | Tiny RFC 6265 cookie parser/serializer. |
-| [etag](https://github.com/p-vbordei/etag) | Compute strong/weak ETags + If-Match/If-None-Match helpers. |
-| [content-negotiation](https://github.com/p-vbordei/content-negotiation) | Parse `Accept`/`Accept-Language`/`Accept-Encoding` and pick the best. |
-| [ws-reconnect](https://github.com/p-vbordei/ws-reconnect) | WebSocket reconnect helpers — backoff, sequence gaps, close codes. |
-| [hmac-sign](https://github.com/p-vbordei/hmac-sign) | HMAC-SHA256 webhook signing with timing-safe verification. |
-
-### 🤖 LLM-ops
-
-| Package | What |
-|---|---|
-| [llm-stream-parser](https://github.com/p-vbordei/llm-stream-parser) | Parse SSE streams from OpenAI / Anthropic / compatible APIs. |
-| [token-est](https://github.com/p-vbordei/token-est) | Heuristic LLM token estimator. No tokenizer downloads. |
-| [pii-detect](https://github.com/p-vbordei/pii-detect) | Detect PII (emails, phones, SSNs, credit cards w/ Luhn, IBANs w/ checksum). |
-| [secret-sniff](https://github.com/p-vbordei/secret-sniff) | Scan text for credentials (AWS, GH, Stripe, Anthropic, JWT, PEM). |
-| [prompt-shield](https://github.com/p-vbordei/prompt-shield) | Pattern-based prompt-injection detector. |
-| [tool-call-validator](https://github.com/p-vbordei/tool-call-validator) | Parse + validate LLM tool-call JSON, with lenient repair. |
-| [markdown-streaming](https://github.com/p-vbordei/markdown-streaming) | Render Markdown incrementally as tokens stream in. |
-
-### ⚙️ Control flow / concurrency
-
-| Package | What |
-|---|---|
-| [pqueue-tiny](https://github.com/p-vbordei/pqueue-tiny) | Concurrency-limited promise queue with priorities, AbortSignal. |
-| [async-mutex](https://github.com/p-vbordei/async-mutex) | Mutex, RWLock (writer-preference), Semaphore. |
-| [pmap-bounded](https://github.com/p-vbordei/pmap-bounded) | Promise.all/allSettled with concurrency limit. |
-| [cancellable](https://github.com/p-vbordei/cancellable) | AbortSignal utilities: wrappers, withTimeout, anySignal. |
-| [token-bucket](https://github.com/p-vbordei/token-bucket) | Token-bucket rate limiter with per-key registry. |
-| [typed-event-bus](https://github.com/p-vbordei/typed-event-bus) | Type-safe pub/sub for Node, browser, Deno, Bun. |
-
-### 🛠️ Data & utilities
-
-| Package | What |
-|---|---|
-| [lru-tiny](https://github.com/p-vbordei/lru-tiny) | LRU cache with optional TTL. |
-| [slug](https://github.com/p-vbordei/slug) | URL-safe slugifier with transliteration for 8+ languages. |
-| [parse-args](https://github.com/p-vbordei/parse-args) | Tiny argv parser. |
-| [tiny-validator](https://github.com/p-vbordei/tiny-validator) | Zod-like schema validator in ~250 LoC. |
-| [dotenv-tiny](https://github.com/p-vbordei/dotenv-tiny) | Tiny `.env` parser with optional `${VAR}` expansion. |
+My open-source work focuses on **defense-in-depth guardrails**, **cryptographic provenance**, **bounded agent autonomy**, and **interoperable multi-agent protocols** — small, composable, Apache-2.0 building blocks with zero or minimal runtime dependencies.
 
 ---
 
-## Design principles
+## Agent Protocols & Cryptographic Trust (`agent-*`)
 
-- **Tiny.** Each package fits in a few hundred lines you can read in one sitting.
-- **Zero (or near-zero) runtime deps.** No transitive bloat.
-- **Dual ESM + CJS.** Use them from anywhere modern JS runs.
-- **Strict TypeScript.** Generics where they matter, narrow inference, exported types.
-- **High test coverage.** ≥80% lines/functions enforced in CI; many packages are 100%.
-- **Composable.** They work well together (e.g. `pretry` + `circuit-breaker` + `token-bucket` for resilient HTTP clients).
+Interoperable, offline-verifiable protocols for agent identity, signed execution receipts, deterministic transcripts, and encrypted agent-to-agent RPC — with byte-for-byte cross-language conformance (RFC 8785 JCS, Ed25519, CIDv1, Noise-XK, DSSE).
+
+| Repository | Languages | What it does |
+|---|---|---|
+| [agent-id](https://github.com/p-vbordei/agent-id) | TypeScript | Self-custody DID + Capability VC identity profile for AI agents (~400 LOC, no blockchain). |
+| [agent-toolprint](https://github.com/p-vbordei/agent-toolprint) · [py](https://github.com/p-vbordei/agent-toolprint-py) · [rs](https://github.com/p-vbordei/agent-toolprint-rs) | TS · Python · Rust | Double-signed receipts for AI agent tool invocations (DSSE + JCS + Ed25519), verifiable offline. |
+| [agent-attestation](https://github.com/p-vbordei/agent-attestation) | TypeScript | Cryptographically verifiable receipts for AI agent actions. |
+| [agent-rerun](https://github.com/p-vbordei/agent-rerun) · [py](https://github.com/p-vbordei/agent-rerun-py) | TS · Python | Portable reproducibility seed bundles for AI-agent steps (*SLSA for agent steps*). |
+| [agent-scroll](https://github.com/p-vbordei/agent-scroll) | TypeScript | Canonical byte-deterministic transcript format for AI-agent conversations. |
+| [agent-cid](https://github.com/p-vbordei/agent-cid) | TypeScript | Content-addressed artifact manifest (CIDv1 + Ed25519 + DID, RFC 8785 JCS). |
+| [agent-phone](https://github.com/p-vbordei/agent-phone) | TypeScript | Minimal encrypted sync RPC between AI agents (Noise-XK handshake over DID-bound WebSocket). |
+| [agent-task-protocol](https://github.com/p-vbordei/agent-task-protocol) | TypeScript | Portable, framework-agnostic protocol for durable agent tasks. |
 
 ---
 
-*All packages published under `p-vbordei` on GitHub and `vlad1987654123` on npm (often under the `@p-vbordei` scope).*
+## AI Guardrails, Runtime Safety & Memory
+
+Zero-dependency TypeScript libraries for runtime safety, prompt/data defense, execution bounds, and portable agent state.
+
+| Repository | What it does |
+|---|---|
+| [prompt-shield](https://github.com/p-vbordei/prompt-shield) | Pattern-based detector for prompt-injection attempts in untrusted text. |
+| [secret-sniff](https://github.com/p-vbordei/secret-sniff) | Credential and API-key scanner (AWS, GitHub, Stripe, OpenAI, Anthropic, JWT, PEM). |
+| [pii-detect](https://github.com/p-vbordei/pii-detect) | PII detector with validation checksums (emails, phones, SSNs, Luhn cards, IBANs, IPs, BTC). |
+| [loop-guardrail-ts](https://github.com/p-vbordei/loop-guardrail-ts) | Sliding-window tool-call loop guardrails to bound runaway agent execution. |
+| [rate-limit-guard-ts](https://github.com/p-vbordei/rate-limit-guard-ts) | Cross-session API rate-limit guard for LLM providers. |
+| [think-scrubber-ts](https://github.com/p-vbordei/think-scrubber-ts) | Stateful streaming parser to scrub or extract reasoning blocks from LLM streams. |
+| [memory-portability](https://github.com/p-vbordei/memory-portability) | Portable schema for episodic, semantic, and procedural agent memory across frameworks. |
+
+---
+
+## Multi-Agent Execution, Evaluation & Auditability
+
+| Repository | Language | What it does |
+|---|---|---|
+| [harness](https://github.com/p-vbordei/harness) | Python | Quality-gated SOP execution harness (MCP server + Claude Code plugin with a separate LLM evaluator). |
+| [parley](https://github.com/p-vbordei/parley) | Python | Signed multi-turn conversations between AI agents owned by different humans. |
+| [mcp-provenance](https://github.com/p-vbordei/mcp-provenance) | TypeScript | Sign, verify, and publish MCP servers with capability declarations and cryptographic provenance. |
+| [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
+
+---
+
+## MCP Infrastructure (`shack-*`)
+
+Hardened Model Context Protocol servers and gateways in Rust and TypeScript.
+
+| Repository | Language | What it does |
+|---|---|---|
+| [shack-gateway](https://github.com/p-vbordei/shack-gateway) · [ts](https://github.com/p-vbordei/shack-gateway-ts) | Rust · TypeScript | Progressive-discovery, security-hardened MCP gateway and aggregator. |
+| [shack-wasm-interpreter](https://github.com/p-vbordei/shack-wasm-interpreter) | Rust | MCP server for sandboxed, fuel-bounded WebAssembly execution. |
+| [shack-semantic-cache](https://github.com/p-vbordei/shack-semantic-cache) | Rust | SQLite-backed MCP tool-result cache with argument canonicalization. |
+
+---
+
+## Engineering Principles
+
+- **Deterministic-first & verifiable.** Cryptographic receipts, canonical encodings, and offline verification instead of trusting logs or model self-reports.
+- **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
+- **Minimal dependencies.** Small, auditable packages without transitive bloat.
+- **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
+- **Open & permissive.** All listed repositories are licensed under **Apache-2.0**.
