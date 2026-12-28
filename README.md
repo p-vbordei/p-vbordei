@@ -111,11 +111,12 @@ Composable TypeScript modules for building AI-native agent platforms with fakes-
 
 ---
 
-## Machine Learning (Rust)
+## Machine Learning & Scientific Computing (Rust)
 
 | Repository | Language | What it does |
 |---|---|---|
 | [gbt-quantile](https://github.com/p-vbordei/gbt-quantile) | Rust | Pure-Rust gradient-boosted trees with quantile regression, pinball loss, early stopping, and JSON serialization (zero BLAS/C++/Python). |
+| [pvlib-rs](https://github.com/p-vbordei/pvlib-rs) | Rust | Pure-Rust solar PV modeling library (port of pvlib-python) — NREL SPA solar position, irradiance transposition, clearsky, single-diode, ModelChain & rayon batch pipelines. |
 
 ---
 
