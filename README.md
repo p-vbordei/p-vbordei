@@ -40,6 +40,7 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
 | [dsl](https://github.com/p-vbordei/dsl) | Python | Domain-Shared Lexicon skill & linter for Claude Code — keeps AI terminology aligned per project and domain. |
 | [v-dev-architect](https://github.com/p-vbordei/v-dev-architect) | HTML · Docs | Claude skill (*Infinite Zoom & Fakes-First*) guiding business-strategy-to-code architecture mapping. |
+| [cubemap](https://github.com/p-vbordei/cubemap) | HTML · Docs | Claude skill for mapping a business from boardroom to functional requirements, simulation, and code (companion to `dsl`). |
 | [triz-agent](https://github.com/p-vbordei/triz-agent) | TypeScript | Multi-agent TRIZ problem-solving system with SSE streaming and vector search. |
 | [personal-ediscovery](https://github.com/p-vbordei/personal-ediscovery) | Python | Privacy-first local indexer for personal email, chats, photos, and documents — with an MCP server interface. |
 | [caregiver-os](https://github.com/p-vbordei/caregiver-os) | Python | Open-source coordination OS for caregivers of an aging parent or disabled family member. |
@@ -79,6 +80,34 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 | [shack-session-replay](https://github.com/p-vbordei/shack-session-replay) · [py](https://github.com/p-vbordei/shack-session-replay-py) · [ts](https://github.com/p-vbordei/shack-session-replay-ts) | Rust · Python · TS | MCP server to record and replay agent tool-call trajectories. |
 | [shack-blackboard](https://github.com/p-vbordei/shack-blackboard) · [py](https://github.com/p-vbordei/shack-blackboard-py) · [ts](https://github.com/p-vbordei/shack-blackboard-ts) | Rust · Python · TS | MCP server providing a shared blackboard with pub/sub for multi-agent coordination. |
 | [shack-payment-gateway](https://github.com/p-vbordei/shack-payment-gateway) · [py](https://github.com/p-vbordei/shack-payment-gateway-py) · [ts](https://github.com/p-vbordei/shack-payment-gateway-ts) | Rust · Python · TS | MCP server for EIP-191 cryptographic micropayment authorization. |
+| [shack-sandbox](https://github.com/p-vbordei/shack-sandbox) | TypeScript | OS-sandbox policy (`bwrap` / Seatbelt) with injectable enforcer and `FakeSandbox`. |
+| [shack-terminal](https://github.com/p-vbordei/shack-terminal) | TypeScript | Terminal surface with zero-dep subprocess runner, optional PTY backend, and `FakeTerminal`. |
+| [shack-browser](https://github.com/p-vbordei/shack-browser) | TypeScript | Browser action surface with pure CDP translation over injectable transport and `FakeBrowser`. |
+| [shack-daemon](https://github.com/p-vbordei/shack-daemon) | TypeScript | BYO-machine outbound WebSocket relay client and machine registry. |
+
+---
+
+## Agent Platform & Runtime Building Blocks (`cube-*`)
+
+Composable TypeScript modules for building AI-native agent platforms with fakes-first contracts, W3C trace envelopes, hierarchical policy/instruction loading, readiness scoring, and enterprise identity.
+
+| Repository | Language | What it does |
+|---|---|---|
+| [cube-spine](https://github.com/p-vbordei/cube-spine) | TypeScript | Event envelope (W3C `traceparent` + CloudEvents), idempotent in-process bus, and signed hash-chained transcript. |
+| [cube-runtime](https://github.com/p-vbordei/cube-runtime) | TypeScript | Own-the-loop 5-phase agent cognition runtime behind a swappable model backend. |
+| [eval-gate](https://github.com/p-vbordei/eval-gate) | TypeScript | 3-layer quality gate (deterministic veto, trusted rules, cross-family LLM jury) routing ship/retry/escalate. |
+| [settings-engine](https://github.com/p-vbordei/settings-engine) | TypeScript | Hierarchical settings resolution (org → project → folder → user; extension-only, fail-closed). |
+| [agent-instructions](https://github.com/p-vbordei/agent-instructions) | TypeScript | Hierarchical `AGENTS.md` instruction resolver (nearest-wins). |
+| [agent-rules](https://github.com/p-vbordei/agent-rules) | TypeScript | Glob-scoped coding-rules loader (personal + project tiers). |
+| [agent-worktree](https://github.com/p-vbordei/agent-worktree) | TypeScript | Git worktree lifecycle wrapper for per-task agent isolation. |
+| [cube-file-editor](https://github.com/p-vbordei/cube-file-editor) | TypeScript | Surgical block-based editing, reading, and writing tools with path-traversal guards. |
+| [cube-hooks](https://github.com/p-vbordei/cube-hooks) | TypeScript | Deterministic 9-event lifecycle-hook engine with 3-tier precedence and deny-floor aggregation. |
+| [cube-skills](https://github.com/p-vbordei/cube-skills) | TypeScript | `SKILL.md` loader with progressive disclosure and slash commands. |
+| [repo-readiness](https://github.com/p-vbordei/repo-readiness) | TypeScript | Scores a repo's agent-readiness (L1–L5) via file scans, pillar criteria, and JSONL report store. |
+| [maturity-scorecard](https://github.com/p-vbordei/maturity-scorecard) | TypeScript | Scores AI-native maturity (L0–L3) across capability and governance-readiness axes. |
+| [cubability-sorter](https://github.com/p-vbordei/cubability-sorter) | TypeScript | Ranks work into Tiers 1–4 by readiness to become an agent cube. |
+| [sso-broker](https://github.com/p-vbordei/sso-broker) | TypeScript | OIDC/SAML relying-party normalizing to `Principal`, with RS256/JWKS verification via Web Crypto. |
+| [scim-provider](https://github.com/p-vbordei/scim-provider) | TypeScript | SCIM 2.0 server surface (Users/Groups CRUD, PATCH, filtering) for directory sync. |
 
 ---
 
@@ -98,6 +127,7 @@ Hardened Model Context Protocol servers and gateways in Rust, Python, and TypeSc
 | [thermal-hotspot-sim](https://github.com/p-vbordei/thermal-hotspot-sim) | Python | Desktop simulation of an ESP32-S3 + MLX90614 thermal hotspot scanner for electrical panels. |
 | [vibration-acoustic-signature](https://github.com/p-vbordei/vibration-acoustic-signature) | C | Predictive maintenance for power transformers via on-device FFT vibration analysis (ESP32-S3 + ADXL345). |
 | [portable-c37118-gateway](https://github.com/p-vbordei/portable-c37118-gateway) | Python | Portable IEEE C37.118.2 synchrophasor gateway (PDC): real-time binary parser and live phasor-diagram UI. |
+| [PD-Monitor](https://github.com/p-vbordei/PD-Monitor) | C++ · Python | Low-cost ESP32-S3 RF noise-floor anomaly sensor & desktop simulator for early-warning insulation / partial discharge monitoring. |
 
 ---
 
@@ -120,4 +150,4 @@ Tiny, strict TypeScript utilities — dual ESM+CJS, zero runtime dependencies, h
 - **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
 - **Minimal dependencies.** Small, auditable packages without transitive bloat.
 - **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
-- **Open & transparent.** Apache-2.0 across libraries and protocols (`triz-agent` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
+- **Open & transparent.** Apache-2.0 across libraries and protocols (`triz-agent` and `PD-Monitor` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
