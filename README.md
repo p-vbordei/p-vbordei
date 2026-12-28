@@ -62,6 +62,14 @@ Hardened Model Context Protocol servers and gateways in Rust and TypeScript.
 
 ---
 
+## Machine Learning & Scientific Computing (Rust)
+
+| Repository | Language | What it does |
+|---|---|---|
+| [gbt-quantile](https://github.com/p-vbordei/gbt-quantile) | Rust | Pure-Rust gradient-boosted trees with quantile regression, pinball loss, early stopping, and JSON serialization (zero BLAS/C++/Python). |
+
+---
+
 ## Engineering Principles
 
 - **Deterministic-first & verifiable.** Cryptographic receipts, canonical encodings, and offline verification instead of trusting logs or model self-reports.
