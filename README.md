@@ -40,6 +40,7 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | [calendar-integration-engine](https://github.com/p-vbordei/calendar-integration-engine) | Rust · TypeScript | Hybrid Rust/WASM + TypeScript calendar & meeting engine (RFC 5545, RRULE, Google/Microsoft adapters, D1, Hono) for Cloudflare Workers. |
 | [chat-cf-v2](https://github.com/p-vbordei/chat-cf-v2) | TypeScript | High-performance serverless Matrix homeserver on Cloudflare Workers (Durable Objects, D1, KV, R2) — compatible with Cinny & FluffyChat. |
 | [DocsSign](https://github.com/p-vbordei/DocsSign) | TypeScript | Open-source Cloudflare Edge electronic signature platform (Workers, D1, R2, Drizzle ORM, React 19, `pdf-lib`, HMAC webhooks, edge SMTP & RFC 5545). |
+| [edge-agent-cf](https://github.com/p-vbordei/edge-agent-cf) | TypeScript | Serverless autonomous AI agent runtime on Cloudflare Workers + Durable Objects (SQLite) + Vectorize — swarm, HITL, evals, self-rewrite, skills & multi-channel bridges. |
 | [harness](https://github.com/p-vbordei/harness) | Python | Quality-gated SOP execution harness (MCP server + Claude Code plugin with a separate LLM evaluator). |
 | [mcp-provenance](https://github.com/p-vbordei/mcp-provenance) | TypeScript | Sign, verify, and publish MCP servers with capability declarations and cryptographic provenance. |
 | [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
@@ -156,4 +157,4 @@ Tiny, strict TypeScript utilities — dual ESM+CJS, zero runtime dependencies, h
 - **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
 - **Minimal dependencies.** Small, auditable packages without transitive bloat.
 - **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
-- **Open & transparent.** Apache-2.0 across libraries and protocols (`execution-os`, `calendar-integration-engine`, `chat-cf-v2`, `DocsSign`, `multi-repo-agent-coord`, `triz-agent`, and `PD-Monitor` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
+- **Open & transparent.** Apache-2.0 across libraries and protocols (`execution-os`, `calendar-integration-engine`, `chat-cf-v2`, `DocsSign`, `edge-agent-cf`, `multi-repo-agent-coord`, `triz-agent`, and `PD-Monitor` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
