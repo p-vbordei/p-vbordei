@@ -27,6 +27,7 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | [agent-launch](https://github.com/p-vbordei/agent-launch) · [py](https://github.com/p-vbordei/agent-launch-py) · [rs](https://github.com/p-vbordei/agent-launch-rs) | TS · Python · Rust | Platform-native release announcement drafter from repo metadata (drafts-only). |
 | [agent-pay](https://github.com/p-vbordei/agent-pay) · [py](https://github.com/p-vbordei/agent-pay-py) · [rs](https://github.com/p-vbordei/agent-pay-rs) | TS · Python · Rust | L402 + DID-signed invoices for agent-to-agent Lightning payments. |
 | [parley](https://github.com/p-vbordei/parley) · [agent-rooms-rs](https://github.com/p-vbordei/agent-rooms-rs) | Python · Rust | Signed multi-turn conversations between AI agents owned by different humans. |
+| [multi-repo-agent-coord](https://github.com/p-vbordei/multi-repo-agent-coord) | Markdown | Zero-tooling `BOARD.md` coordination convention for polyrepo AI-agent families. |
 
 ---
 
@@ -35,6 +36,8 @@ Interoperable, offline-verifiable protocols for agent identity, signed execution
 | Repository | Languages | What it does |
 |---|---|---|
 | [kindred](https://github.com/p-vbordei/kindred) | Python · TypeScript | Signed knowledge network for teams & AI agents — Ed25519 provenance, threshold blessings, auto-expiry, CLI, Web UI & Claude Code plugin. |
+| [execution-os](https://github.com/p-vbordei/execution-os) | TypeScript · Rust/WASM | Edge-native spatial execution & EOS OS on Cloudflare Workers (Yjs CRDT + Durable Objects, D1, R2, Rust/WASM org-engine, Calendar Engine & native MCP server). |
+| [calendar-integration-engine](https://github.com/p-vbordei/calendar-integration-engine) | Rust · TypeScript | Hybrid Rust/WASM + TypeScript calendar & meeting engine (RFC 5545, RRULE, Google/Microsoft adapters, D1, Hono) for Cloudflare Workers. |
 | [harness](https://github.com/p-vbordei/harness) | Python | Quality-gated SOP execution harness (MCP server + Claude Code plugin with a separate LLM evaluator). |
 | [mcp-provenance](https://github.com/p-vbordei/mcp-provenance) | TypeScript | Sign, verify, and publish MCP servers with capability declarations and cryptographic provenance. |
 | [explain-since](https://github.com/p-vbordei/explain-since) | TypeScript | Standardized *"what did the agent do since timestamp T?"* audit primitive. |
@@ -151,4 +154,4 @@ Tiny, strict TypeScript utilities — dual ESM+CJS, zero runtime dependencies, h
 - **Defense-in-depth by default.** Guardrails, sandboxing, loop bounds, and PII/secret scanning enforced outside the model.
 - **Minimal dependencies.** Small, auditable packages without transitive bloat.
 - **Cross-language rigor.** TypeScript, Python, and Rust implementations tested against shared conformance vectors.
-- **Open & transparent.** Apache-2.0 across libraries and protocols (`triz-agent` and `PD-Monitor` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
+- **Open & transparent.** Apache-2.0 across libraries and protocols (`execution-os`, `calendar-integration-engine`, `multi-repo-agent-coord`, `triz-agent`, and `PD-Monitor` under MIT; `kindred` and `agent-rooms-rs` under AGPL-3.0).
